@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff"><title>Ayrshire College | College Intelligence Platform</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="ayrshire-college-logo.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar"><a class="brand" href="#main" aria-label="Ayrshire College data platform demonstration, home">
+<img class="brand-logo" src="ayrshire-college-logo.png" alt="Ayrshire College" width="111" height="39">
+<span class="brand-sep" aria-hidden="true"></span>
+<span class="brand-text">Data Platform<small>Demonstration with Aqovia</small></span>
+</a>
+<div class="top-meta"><span class="meta-pill">Offline demo</span><span class="meta-pill">Synthetic data</span></div>
+</header>
+  <main id="main" tabindex="-1">
+    <div class="app-shell">
+      <nav class="side-nav" id="side-nav" aria-label="Platform sections"></nav>
+      <section class="workspace">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">AYRSHIRE COLLEGE · COLLEGE INTELLIGENCE PLATFORM</div>
+            <h2 id="page-title">College insights</h2>
+            <p class="page-sub" id="page-sub"></p>
+          </div>
+          <div class="head-actions">
+            <button class="secondary-btn" id="present-toggle" type="button" aria-pressed="false">⛶ Presenter mode</button>
+            <button class="secondary-btn" id="reset-demo" type="button">↺ Reset demo</button>
+            <button class="primary-btn walkthrough-launch" id="walkthrough-start" type="button">▷ &nbsp;Start guided tour</button>
+          </div>
+        </div>
+        <div class="control-bar" id="control-bar" role="group" aria-label="View settings"></div>
+        <div id="dash-status"></div>
+        <div id="dashboard-view" class="programme-view"><div id="dashboard"></div></div>
+      <div id="future-view" class="programme-view" aria-label="Sample records and data-owner register" hidden>
+      <div class="future-notice"><b>SIMULATION</b><span>Every step runs in your browser on synthetic sample records. No real College system or data is used.</span></div>
+      <nav class="domain-tabs" role="tablist" aria-label="Data domains"><button class="domain-tab active" id="dtab-student" data-domain="student" role="tab" aria-selected="true" aria-controls="domain-workspace"><span class="tab-icon">↗</span><span>Student<small>Learner records & outcomes</small></span><span class="tab-arrow">→</span></button><button class="domain-tab" id="dtab-finance" data-domain="finance" role="tab" aria-selected="false" aria-controls="domain-workspace" tabindex="-1"><span class="tab-icon">£</span><span>Finance<small>Budgets & actuals</small></span><span class="tab-arrow">→</span></button><button class="domain-tab" id="dtab-hr" data-domain="hr" role="tab" aria-selected="false" aria-controls="domain-workspace" tabindex="-1"><span class="tab-icon">◉</span><span>HR<small>Workforce & headcount</small></span><span class="tab-arrow">→</span></button><button class="domain-tab" id="dtab-quality" data-domain="quality" role="tab" aria-selected="false" aria-controls="domain-workspace" tabindex="-1"><span class="tab-icon">⌁</span><span>Data quality<small>Issues and fixes</small></span><span class="tab-arrow">→</span></button></nav>
+      <div class="journey-box"><div class="journey-top"><div><div class="eyebrow">SHARED DATA JOURNEY</div><h3 id="journey-title">Student records to learner insight</h3></div><button class="primary-btn" id="trace-btn">▷ &nbsp;Trace complete data journey</button></div><div class="journey" id="journey"></div><div class="journey-detail" id="journey-detail">Select a stage to see what happens. All stages are shown in this workspace.</div></div>
+      <div id="domain-workspace" role="tabpanel" aria-labelledby="dtab-student"></div>
+      
+      </div>
+      </section>
+    </div>
+  </main><footer><span>AYRSHIRE COLLEGE × AQOVIA</span><span>College Intelligence Platform simulation <b>·</b> All figures are synthetic · Works offline</span></footer>
+  <script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
